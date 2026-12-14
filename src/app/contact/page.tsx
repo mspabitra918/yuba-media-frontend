@@ -75,7 +75,7 @@ export default function ContactPage() {
                         Phone
                       </p>
                       <p className="mt-1 font-semibold text-ink">
-                        (747) 208-0334
+                        (747) 200-5900
                       </p>
                     </div>
                   </div>
@@ -89,7 +89,7 @@ export default function ContactPage() {
                         Address
                       </p>
                       <p className="mt-1 font-semibold text-ink">
-                        1968 South Coast Highway #9099, Laguna Beach, CA 92651
+                        350 Sansome St, Suite 820, San Francisco, CA 94104
                       </p>
                     </div>
                   </div>
